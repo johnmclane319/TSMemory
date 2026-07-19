@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.8.34330.188
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TVTestSrc", "TVTestSrc\TVTestSrc.vcxproj", "{6CF097E1-69E6-4D9C-A038-17F88DF384A3}"
-EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TSMemory", "TSMemory\TSMemory.vcxproj", "{56B2D258-2419-4F96-864F-4C2C59C56018}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CaptureUtil", "CaptureUtil\CaptureUtil.vcxproj", "{C294E6D0-C070-41F3-B1BB-FDA7306F0658}"
