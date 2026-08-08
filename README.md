@@ -1,7 +1,7 @@
 # TSMemory ver0.4.0.1
-<strong>　　　　　～準備中～　　　　</strong><br>
-~~【AviUtl2で利用される方はこちら】<br>
-<strong><a href="https://github.com/BrigandfriendKT/TSMemoryNeo">TSMemoryNeo</a> (TSMemoryの後継ソフト）</strong><br>~~
+<strong>　　　　　～公開中～　　　　</strong><br>
+【AviUtl2で利用される方はこちら】<br>
+<strong><a href="https://github.com/BrigandfriendKT/TSMemoryNeo">TSMemoryNeo</a> (TSMemoryの後継ソフト）</strong><br>
 
 ---
 
